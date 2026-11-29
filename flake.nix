@@ -26,7 +26,7 @@
     spicetify.url = "github:Gerg-L/spicetify-nix";
 
     dw-proton-nix = {
-      url = "github:Shochraos/dw-proton-nix";
+      url = "github:Shochraos/custom-proton-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
