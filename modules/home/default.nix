@@ -9,6 +9,7 @@
     #./docker.nix
     ./fish.nix
     ./godot.nix
+    ./gtk.nix
     ./home-packages.nix
     ./hyprland
     ./kitty.nix

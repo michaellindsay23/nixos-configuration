@@ -2,8 +2,6 @@
 {
   environment.systemPackages = with pkgs; [
     egl-wayland
-    dconf
-    papirus-icon-theme
   ];
 
   #services.xserver.enable = false;
@@ -25,17 +23,5 @@
     extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
   }; 
 
-  gtk = {
-    enable = true;
-    iconTheme = {
-      name = "Papirus-Dark";
-      package = pkgs.papirus-icon-theme;
-    };
-  };
-
-  dconf.settings = {
-    "org/gnome/desktop/interface" = {
-      icon-theme = "Papirus-Dark";
-    };
-  }
+  programs.dconf.enable = true;
 }
