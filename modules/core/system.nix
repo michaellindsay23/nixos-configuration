@@ -26,6 +26,7 @@
 
   boot.extraModprobeConfig = ''
     options iwlwifi power_save=0
+    options iwlwifi bt_coex_active=0
   '';
 
   environment.pathsToLink = [ "/share/icons" "/share/themes" ];
@@ -54,7 +55,10 @@
     blueman.enable = true;
     sunshine.enable = true;
     hardware.openrgb.enable = true;
+    pipewire.wireplumber.enable = true;
   };
+
+  security.rtkit.enable = true;
 
   hardware = {
     bluetooth = {
