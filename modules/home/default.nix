@@ -2,7 +2,6 @@
 {
   imports = [
     ./ani-cli.nix
-    ./adwaita.nix
     ./caelestia.nix
     ./comma.nix
     ./dev.nix

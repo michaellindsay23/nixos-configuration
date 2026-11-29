@@ -59,6 +59,7 @@ in
 
           exec-once = [
             "exec systemctl --user import-environment PATH && systemctl --user restart xdg-desktop-portal.service"
+            "dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_DATA_DIRS"
             "caelestia-shell"
             "hyprdynamicmonitors run"
           ];

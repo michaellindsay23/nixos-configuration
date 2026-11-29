@@ -28,6 +28,8 @@
     options iwlwifi power_save=0
   '';
 
+  environment.pathsToLink = [ "/share/icons" "/share/themes" ];
+
   # terminal packages I find useful
   environment.systemPackages = with pkgs; [
     vim
