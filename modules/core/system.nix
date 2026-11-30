@@ -26,7 +26,6 @@
 
   boot.extraModprobeConfig = ''
     options iwlwifi power_save=0
-    options iwlwifi bt_coex_active=0
   '';
 
   environment.pathsToLink = [ "/share/icons" "/share/themes" ];
